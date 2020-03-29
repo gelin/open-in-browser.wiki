@@ -1,1 +1,3 @@
-Welcome to the open-in-browser wiki!
+[Translators](Translators)
+
+[Doesn't Work](Doesn't-Work)
